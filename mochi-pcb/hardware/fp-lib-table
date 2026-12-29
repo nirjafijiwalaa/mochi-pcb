@@ -1,4 +1,0 @@
-(fp_lib_table
-  (version 7)
-  (lib (name "deskbot")(type "KiCad")(uri "${KIPRJMOD}/mochi.pretty")(options "")(descr ""))
-)
